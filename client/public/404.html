@@ -1,19 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mr. Black APL</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mr. Black Animal Protection League</title>
     <script>
-        // GitHub Pages SPA redirect
-        // This script redirects all 404s to index.html with the original path preserved
-        const path = window.location.pathname.replace(/\/$/, '');
-        if (path && !path.includes('.')) {
-            sessionStorage.redirect = path;
-            window.location.href = '/mrblackapl/';
+      // Preserve client-side routes when GitHub Pages serves its 404 page.
+      (function () {
+        var path = window.location.pathname;
+        var isFileRequest = /\.[^/]+$/.test(path);
+
+        if (path !== "/" && !isFileRequest) {
+          var requestedUrl = path + window.location.search + window.location.hash;
+          try {
+            window.sessionStorage.setItem("redirect", requestedUrl);
+          } catch (error) {
+            // Fall back to the homepage if session storage is unavailable.
+          }
+          window.location.replace("/");
         }
+      })();
     </script>
-</head>
-<body>
-</body>
+  </head>
+  <body></body>
 </html>
