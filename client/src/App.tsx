@@ -9,6 +9,7 @@ import About from "./pages/About";
 import Rescue from "./pages/Rescue";
 import Rehabilitation from "./pages/Rehabilitation";
 import Adoption from "./pages/Adoption";
+import AdoptionPolicy from "./pages/AdoptionPolicy";
 import Foster from "./pages/Foster";
 import VolunteerHub from "./pages/VolunteerHub";
 import Donate from "./pages/Donate";
@@ -30,6 +31,7 @@ function Router() {
         <Route path="/rescue" component={Rescue} />
         <Route path="/rehabilitation" component={Rehabilitation} />
         <Route path="/adoption" component={Adoption} />
+        <Route path="/adoption-policy" component={AdoptionPolicy} />
         <Route path="/foster" component={Foster} />
         <Route path="/volunteer" component={VolunteerHub} />
         <Route path="/donate" component={Donate} />
