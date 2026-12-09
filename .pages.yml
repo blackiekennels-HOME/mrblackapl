@@ -1,0 +1,61 @@
+content:
+  - name: backend_integration_guide
+    type: file
+    path: BACKEND_INTEGRATION_GUIDE.md
+  - name: content_calendar_3_months
+    type: file
+    path: CONTENT_CALENDAR_3_MONTHS.md
+  - name: deployment_guide
+    type: file
+    path: DEPLOYMENT_GUIDE.md
+  - name: deploy_cheatsheet
+    type: file
+    path: DEPLOY_CHEATSHEET.md
+  - name: domain_migration_guide
+    type: file
+    path: DOMAIN_MIGRATION_GUIDE.md
+  - name: donor_database_template
+    type: file
+    path: DONOR_DATABASE_TEMPLATE.md
+  - name: donor_strategy_5_year_plan
+    type: file
+    path: DONOR_STRATEGY_5_YEAR_PLAN.md
+  - name: github_actions_setup
+    type: file
+    path: GITHUB_ACTIONS_SETUP.md
+  - name: github_pages_deployment
+    type: file
+    path: GITHUB_PAGES_DEPLOYMENT.md
+  - name: google_sheets_donor_database_setup
+    type: file
+    path: GOOGLE_SHEETS_DONOR_DATABASE_SETUP.md
+  - name: implementation_guide
+    type: file
+    path: IMPLEMENTATION_GUIDE.md
+  - name: paystack_plans_setup
+    type: file
+    path: PAYSTACK_PLANS_SETUP.md
+  - name: paystack_public_key_setup
+    type: file
+    path: PAYSTACK_PUBLIC_KEY_SETUP.md
+  - name: refined_campaign_strategy_10k
+    type: file
+    path: REFINED_CAMPAIGN_STRATEGY_10K.md
+  - name: social_media_campaign_strategy
+    type: file
+    path: SOCIAL_MEDIA_CAMPAIGN_STRATEGY.md
+  - name: ultra_lean_campaign_3333_kes
+    type: file
+    path: ULTRA_LEAN_CAMPAIGN_3333_KES.md
+  - name: video_storyboards_15_assets
+    type: file
+    path: VIDEO_STORYBOARDS_15_ASSETS.md
+  - name: campaign_slides_content
+    type: file
+    path: campaign_slides_content.md
+  - name: link_bank
+    type: file
+    path: link_bank.md
+  - name: site_architecture
+    type: file
+    path: site_architecture.md
