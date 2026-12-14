@@ -204,6 +204,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   { href: "/rescue", label: "Report Animal Cruelty" },
                   { href: "/adoption", label: "Adopt a Pet" },
                   { href: "/adoption-policy", label: "Adoption Policy" },
+                  { href: "/privacy-policy", label: "Privacy Policy" },
                   { href: "/foster", label: "Foster a Pet" },
                   { href: "/volunteer", label: "Volunteer Hub" },
                   { href: "/donate", label: "Donate" },
