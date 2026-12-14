@@ -1,4 +1,5 @@
 name: Deploy Mr. Black APL to GitHub Pages
+# Re-trigger deployment after repository Actions permissions were updated.
 
 on:
   push:
