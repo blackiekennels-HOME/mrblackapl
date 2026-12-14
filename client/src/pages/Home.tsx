@@ -1,8 +1,11 @@
 import { useEffect, useRef } from "react";
 import { Link } from "wouter";
-import { ArrowRight, Heart, Shield, Users, AlertTriangle, Star, ChevronRight, Home as HomeIcon } from "lucide-react";
+import { ArrowRight, Heart, Shield, Users, AlertTriangle, Star, ChevronRight, Home as HomeIcon, Instagram, Music2, MessageCircle } from "lucide-react";
 
 const WHATSAPP_URL = "https://wa.me/254794277833?text=Hello%20Mr.%20Black%20APL%2C%20I%20need%20help%20with%20an%20animal.";
+const TIKTOK_URL = "https://www.tiktok.com/@mrblackapl";
+const INSTAGRAM_URL = "https://www.instagram.com/mrblack_apl/";
+const WHATSAPP_ADOPTION_URL = "https://wa.me/254794277833?text=Hello%20Mr.%20Black%20APL.%20I%27m%20interested%20in%20adopting%20an%20animal%20and%20would%20like%20assistance%20from%20your%20adoption%20team.";
 
 function useScrollReveal() {
   useEffect(() => {
@@ -55,32 +58,6 @@ const programs = [
   },
 ];
 
-const adoptablePets = [
-  {
-    name: "Kali",
-    breed: "German Shepherd Mix",
-    age: "2 years",
-    gender: "Male",
-    img: "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&q=80",
-    desc: "Energetic and loyal. Great with children and other dogs.",
-  },
-  {
-    name: "Amara",
-    breed: "Labrador Mix",
-    age: "1 year",
-    gender: "Female",
-    img: "https://images.unsplash.com/photo-1552053831-71594a27632d?w=400&q=80",
-    desc: "Gentle and affectionate. Loves cuddles and walks.",
-  },
-  {
-    name: "Simba",
-    breed: "Boerboel Mix",
-    age: "3 years",
-    gender: "Male",
-    img: "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=400&q=80",
-    desc: "Calm and protective. Perfect for a family home.",
-  },
-];
 
 const testimonials = [
   {
@@ -312,53 +289,114 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Featured Adoptable Pets */}
-      <section className="py-20" style={{ background: "oklch(0.08 0 0)" }}>
+      {/* Adoption & Rehoming Discovery */}
+      <section className="py-20 md:py-24" style={{ background: "#020202" }}>
         <div className="container">
-          <div className="flex flex-col md:flex-row items-start md:items-end justify-between mb-12 gap-4">
-            <div className="fade-up">
-              <div className="section-label">Ready for a Home</div>
-              <div className="gold-line" />
-              <h2 style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900, fontSize: "clamp(1.8rem, 4vw, 2.8rem)", color: "white", marginTop: "0.5rem" }}>
-                Meet Our Animals
-              </h2>
-            </div>
-            <Link href="/adoption">
-              <span className="btn-outline-gold fade-up" style={{ transitionDelay: "150ms" }}>
-                View All Animals <ChevronRight size={14} />
-              </span>
-            </Link>
+          <div className="max-w-3xl mx-auto text-center mb-12 fade-up">
+            <div className="section-label">Adoption &amp; Rehoming</div>
+            <div className="gold-line mx-auto" />
+            <h2 style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900, fontSize: "clamp(2rem, 4vw, 3rem)", color: "#FFFFFF", marginTop: "0.75rem", lineHeight: 1.15 }}>
+              Find Your New Best Friend
+            </h2>
+            <p className="text-lg font-semibold mt-4" style={{ color: "#E49000" }}>A new beginning starts with you.</p>
+            <p className="mt-5 leading-7" style={{ color: "#d0d0d0" }}>
+              Looking to adopt? Your new best friend could be waiting for you.
+            </p>
+            <p className="mt-3 leading-7" style={{ color: "#b8b8b8" }}>
+              At Mr. Black APL, animals are constantly moving through different stages of rescue, rehabilitation and rehoming. That's why we share our latest animal updates on TikTok and Instagram rather than maintain a fixed list on our website. Explore their stories, discover animals looking for homes and connect with our adoption team.
+            </p>
           </div>
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {adoptablePets.map((pet, i) => (
-              <div key={i} className="apl-card overflow-hidden fade-up" style={{ transitionDelay: `${i * 100}ms` }}>
-                <div className="relative overflow-hidden" style={{ aspectRatio: "4/3" }}>
-                  <img
-                    src={pet.img}
-                    alt={`${pet.name} — ${pet.breed} available for adoption at Mr. Black APL Kenya`}
-                    className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
-                  />
-                  <div className="absolute top-3 right-3">
-                    <span className="px-2 py-1 text-xs font-bold rounded" style={{ background: "oklch(0.72 0.18 75)", color: "oklch(0.08 0 0)", fontFamily: "'Source Sans 3', sans-serif", letterSpacing: "0.05em" }}>
-                      Available
-                    </span>
-                  </div>
-                </div>
-                <div className="p-5">
-                  <div className="flex items-center justify-between mb-2">
-                    <h3 style={{ fontFamily: "'Playfair Display', serif", fontWeight: 700, fontSize: "1.2rem", color: "white" }}>{pet.name}</h3>
-                    <span style={{ fontSize: "0.75rem", color: "oklch(0.55 0 0)" }}>{pet.gender} · {pet.age}</span>
-                  </div>
-                  <div style={{ fontSize: "0.8rem", color: "oklch(0.72 0.18 75)", marginBottom: "0.5rem", fontFamily: "'Source Sans 3', sans-serif" }}>{pet.breed}</div>
-                  <p style={{ fontSize: "0.85rem", color: "oklch(0.6 0 0)", lineHeight: "1.6", marginBottom: "1rem" }}>{pet.desc}</p>
-                  <Link href="/adoption">
-                    <span className="btn-gold w-full justify-center" style={{ padding: "0.55rem 1rem", fontSize: "0.75rem" }}>
-                      Adopt Today
-                    </span>
-                  </Link>
+            <article className="apl-card overflow-hidden fade-up">
+              <div className="relative overflow-hidden" style={{ aspectRatio: "16/10" }}>
+                <img
+                  src="https://d2xsxph8kpxj0f.cloudfront.net/310519663770189635/oKSLPQUBxKeHmNC7GHXD5T/adoption-happy-mNqkAqZMdpofB2TKaZ8ea7.webp"
+                  alt="Animal adoption and a hopeful new beginning"
+                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0" style={{ background: "linear-gradient(to top, rgba(0,0,0,.75), transparent 65%)" }} />
+                <div className="absolute bottom-4 left-4 flex items-center gap-2 text-white">
+                  <Heart size={18} style={{ color: "#E49000" }} />
+                  <span className="text-sm font-bold uppercase tracking-wider">Ready for adoption</span>
                 </div>
               </div>
-            ))}
+              <div className="p-6">
+                <h3 className="text-xl font-bold text-white" style={{ fontFamily: "'Playfair Display', serif" }}>Ready for adoption</h3>
+                <p className="mt-3 mb-5 leading-6 text-sm" style={{ color: "#b8b8b8" }}>Meet animals who have completed the necessary care and are looking for loving, responsible homes.</p>
+                <a href={TIKTOK_URL} target="_blank" rel="noopener noreferrer" aria-label="Explore animals ready for adoption on TikTok">
+                  <span className="btn-gold inline-flex">Explore Animals <ArrowRight size={14} /></span>
+                </a>
+              </div>
+            </article>
+
+            <article className="apl-card overflow-hidden fade-up" style={{ transitionDelay: "100ms" }}>
+              <div className="relative overflow-hidden" style={{ aspectRatio: "16/10" }}>
+                <img
+                  src="https://d2xsxph8kpxj0f.cloudfront.net/310519663770189635/oKSLPQUBxKeHmNC7GHXD5T/rehabilitation-care-XQRjkcWEWUBnDhm3tvCHHo.webp"
+                  alt="An animal receiving rehabilitation and recovery support"
+                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0" style={{ background: "linear-gradient(to top, rgba(0,0,0,.75), transparent 65%)" }} />
+                <div className="absolute bottom-4 left-4 flex items-center gap-2 text-white">
+                  <Shield size={18} style={{ color: "#E49000" }} />
+                  <span className="text-sm font-bold uppercase tracking-wider">In rehabilitation</span>
+                </div>
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-bold text-white" style={{ fontFamily: "'Playfair Display', serif" }}>In rehabilitation</h3>
+                <p className="mt-3 mb-5 leading-6 text-sm" style={{ color: "#b8b8b8" }}>Follow the journeys of animals receiving care, recovery and support as they prepare for their next chapter.</p>
+                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Follow rehabilitation journeys on Instagram">
+                  <span className="btn-gold inline-flex">Follow Their Journey <ArrowRight size={14} /></span>
+                </a>
+              </div>
+            </article>
+
+            <article className="apl-card overflow-hidden fade-up" style={{ transitionDelay: "200ms" }}>
+              <div className="relative overflow-hidden" style={{ aspectRatio: "16/10" }}>
+                <img
+                  src="https://d2xsxph8kpxj0f.cloudfront.net/310519663770189635/oKSLPQUBxKeHmNC7GHXD5T/rescue-operations-AzVQw34eC557piXMjrZNEi.webp"
+                  alt="Animal rescue work supporting safe and responsible rehoming"
+                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0" style={{ background: "linear-gradient(to top, rgba(0,0,0,.75), transparent 65%)" }} />
+                <div className="absolute bottom-4 left-4 flex items-center gap-2 text-white">
+                  <HomeIcon size={18} style={{ color: "#E49000" }} />
+                  <span className="text-sm font-bold uppercase tracking-wider">In need of rehoming</span>
+                </div>
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-bold text-white" style={{ fontFamily: "'Playfair Display', serif" }}>In need of rehoming</h3>
+                <p className="mt-3 mb-5 leading-6 text-sm" style={{ color: "#b8b8b8" }}>Discover animals whose current families are looking for safe, loving and responsible new homes.</p>
+                <a href={WHATSAPP_ADOPTION_URL} target="_blank" rel="noopener noreferrer" aria-label="Find out more about rehoming through WhatsApp">
+                  <span className="btn-gold inline-flex">Find Out More <ArrowRight size={14} /></span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div id="adoption-updates" className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <a href={TIKTOK_URL} target="_blank" rel="noopener noreferrer" className="btn-outline-gold justify-center py-4" aria-label="View animals on TikTok">
+              <Music2 size={19} /> VIEW ANIMALS ON TIKTOK
+            </a>
+            <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="btn-outline-gold justify-center py-4" aria-label="Follow Mr. Black APL on Instagram">
+              <Instagram size={19} /> FOLLOW US ON INSTAGRAM
+            </a>
+            <a href={WHATSAPP_ADOPTION_URL} target="_blank" rel="noopener noreferrer" className="btn-outline-gold justify-center py-4" style={{ borderColor: "#25D366", color: "#25D366" }} aria-label="Chat with the Mr. Black APL adoption team on WhatsApp">
+              <MessageCircle size={19} /> CHAT WITH OUR ADOPTION TEAM
+            </a>
+          </div>
+
+          <p className="max-w-3xl mx-auto mt-6 text-center text-sm leading-6" style={{ color: "#d0d0d0" }}>
+            Animal availability changes regularly. Please contact our adoption team to confirm an animal's current status before making adoption arrangements.
+          </p>
+
+          <div className="flex flex-wrap justify-center gap-5 mt-6 text-sm">
+            <Link href="/adoption"><span className="text-white underline underline-offset-4 decoration-[#E49000] hover:text-[#E49000]">Learn about adoption</span></Link>
+            <Link href="/adoption-policy"><span className="text-white underline underline-offset-4 decoration-[#E49000] hover:text-[#E49000]">Read our adoption policy</span></Link>
           </div>
         </div>
       </section>
