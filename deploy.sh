@@ -6,7 +6,7 @@
 # This script automates the process of:
 # 1. Building the static site
 # 2. Committing changes to GitHub
-# 3. Deploying to Manus hosting
+# 3. Deploying to GitHub Pages
 #
 # Usage: ./deploy.sh "Your commit message here"
 # Example: ./deploy.sh "Update homepage with new donor information"
@@ -201,7 +201,7 @@ echo "  Message: $COMMIT_MESSAGE"
 echo "  Timestamp: $TIMESTAMP"
 echo ""
 print_info "Your site will be updated shortly at:"
-echo "  https://mrblackapl-okslpqub.manus.space"
+echo "  https://mrblackapl.co.ke"
 echo ""
 print_info "View your GitHub repository:"
 echo "  https://github.com/yourusername/mrblackapl"

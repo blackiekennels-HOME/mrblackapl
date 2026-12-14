@@ -117,7 +117,7 @@ git diff
 
 ## 📍 Site URLs
 
-- **Live Site:** https://mrblackapl-okslpqub.manus.space
+- **Live Site:** https://mrblackapl.co.ke
 - **GitHub:** https://github.com/yourusername/mrblackapl
 - **Dev Server:** http://localhost:3000
 

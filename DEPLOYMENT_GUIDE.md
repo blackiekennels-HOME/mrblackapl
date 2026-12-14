@@ -303,7 +303,7 @@ If you encounter issues:
 
 After successful deployment:
 
-1. Visit your live site: https://mrblackapl-okslpqub.manus.space
+1. Visit your live site: https://mrblackapl.co.ke
 2. Test all functionality
 3. Check mobile responsiveness
 4. Monitor for any errors
@@ -324,4 +324,4 @@ After successful deployment:
 
 **Project:** Mr. Black APL - Animal Protection League
 
-**Website:** https://mrblackapl-okslpqub.manus.space
+**Website:** https://mrblackapl.co.ke
