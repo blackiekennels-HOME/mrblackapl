@@ -10,6 +10,7 @@ import Rescue from "./pages/Rescue";
 import Rehabilitation from "./pages/Rehabilitation";
 import Adoption from "./pages/Adoption";
 import AdoptionPolicy from "./pages/AdoptionPolicy";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Foster from "./pages/Foster";
 import VolunteerHub from "./pages/VolunteerHub";
 import Donate from "./pages/Donate";
