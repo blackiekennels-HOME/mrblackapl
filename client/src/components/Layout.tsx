@@ -13,6 +13,7 @@ const navLinks = [
   { href: "/adoption", label: "Adoption" },
   { href: "/foster", label: "Foster" },
   { href: "/volunteer", label: "Volunteer" },
+  { href: "/resources", label: "Resources" },
   { href: "/events", label: "Events" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
@@ -208,6 +209,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   { href: "/adoption", label: "Adopt a Pet" },
                   { href: "/adoption-policy", label: "Adoption Policy" },
                   { href: "/privacy-policy", label: "Privacy Policy" },
+                  { href: "/resources", label: "Resources" },
                   { href: "/foster", label: "Foster a Pet" },
                   { href: "/volunteer", label: "Volunteer Hub" },
                   { href: "/donate", label: "Donate" },
@@ -303,3 +305,5 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     </div>
   );
 }
+
+

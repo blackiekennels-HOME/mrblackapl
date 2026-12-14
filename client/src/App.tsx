@@ -22,11 +22,16 @@ import Centers from "./pages/Centers";
 import DonorDashboard from "./pages/DonorDashboard";
 import Layout from "./components/Layout";
 import NewsletterPopup from "./components/NewsletterPopup";
+import { AcademyPathRoute, ResourceArticleRoute, ResourceCategoryRoute, ResourcesPage } from "./pages/Resources";
 
 function Router() {
   return (
     <Layout>
       <Switch>
+        <Route path="/resources/category/:slug" component={ResourceCategoryRoute} />
+        <Route path="/resources/academy/:academySlug" component={AcademyPathRoute} />
+        <Route path="/resources/:slug" component={ResourceArticleRoute} />
+        <Route path="/resources" component={ResourcesPage} />
         <Route path="/" component={Home} />
         <Route path="/about" component={About} />
         <Route path="/rescue" component={Rescue} />
@@ -65,3 +70,5 @@ function App() {
 }
 
 export default App;
+
+
