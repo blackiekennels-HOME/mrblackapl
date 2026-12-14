@@ -21,7 +21,7 @@ export type ResourceArticle = {
 };
 
 export const resourceCategories = [
-  { slug: "adoption", title: "Adoption & Responsible Pet Ownership", description: "Thoughtful guidance for welcoming an animal into your home and caring for them well.", image: "/images/resources/adoption-editorial.jpg", alt: "A Black woman gently greets a dog outdoors in an editorial photograph.", icon: "heart" },
+  { slug: "adoption", title: "Adoption & Responsible Pet Ownership", description: "Thoughtful guidance for welcoming an animal into your home and caring for them well.", image: "/images/resources/apl-puppy-adoption.svg", alt: "A Black caregiver gently holds a small black-and-white puppy; an archive photo from Mr. Black APL.", icon: "heart" },
   { slug: "volunteer-academy", title: "Volunteer Academy", description: "Practical learning paths for people supporting animal welfare in their communities.", image: "/images/resources/apl-team-walking-dogs.jpg", alt: "A Mr. Black APL handler walks with several dogs in an outdoor yard in Kenya.", icon: "users" },
   { slug: "animal-welfare", title: "Animal Welfare & Education", description: "Clear, compassionate information to help animals and the people who care for them.", image: "/images/resources/veterinary-care-editorial.jpg", alt: "A Black veterinary professional examines a dog with a colleague in an editorial photograph.", icon: "paw" },
   { slug: "league-resources", title: "League Resources", description: "Learn how Mr. Black APL connects animals, caregivers, volunteers and professionals.", image: "/images/resources/kenya-dog-editorial.jpg", alt: "A small white dog sits outdoors in Nairobi in an editorial photograph.", icon: "book" },
@@ -56,8 +56,8 @@ export const articles: ResourceArticle[] = [
     category: "Adoption & Responsible Pet Ownership",
     categorySlugs: ["adoption", "animal-welfare"],
     date: "2026-12-14",
-    image: "/images/resources/adoption-editorial.jpg",
-    imageAlt: "A Black woman gently pets a dog outdoors; an illustrative editorial photograph, not a Mr. Black APL adoption listing.",
+    image: "/images/resources/apl-puppy-adoption.svg",
+    imageAlt: "A caregiver holds a young black-and-white puppy; archive photography from Mr. Black APL, not a current adoption listing.",
     featured: true,
     blocks: [
       { heading: "Start with the commitment", paragraphs: ["Adoption is a relationship that can last for many years. Before you begin, think about the daily care an animal needs and the changes your household may experience over time. Choose with care rather than urgency."] },
@@ -148,8 +148,8 @@ export const articles: ResourceArticle[] = [
     category: "League Resources",
     categorySlugs: ["league-resources", "adoption", "volunteer-academy"],
     date: "2026-12-14",
-    image: "/images/resources/adoption-editorial.jpg",
-    imageAlt: "A Black woman spends time with a dog outdoors; illustrative editorial photography, not a foster placement.",
+    image: "/images/resources/apl-puppy-care.svg",
+    imageAlt: "A Kenyan caregiver gently holds a young black-and-white puppy; archive photography from Mr. Black APL.",
     blocks: [
       { heading: "What fostering means", paragraphs: ["Fostering offers an animal temporary care in a home while the people involved consider longer-term arrangements. It can provide a calm place to rest and help the caregiver understand the animal's routine and needs."] },
       { heading: "The League's connector model", paragraphs: ["Mr. Black APL helps connect animals and caregivers with potential foster homes, adopters, volunteers and veterinary professionals. It does not currently operate a permanent physical shelter. A foster placement is coordinated directly with the people responsible for that animal."] },
