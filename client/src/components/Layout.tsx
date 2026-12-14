@@ -184,7 +184,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 <a href="https://facebook.com/mrblackapl" target="_blank" rel="noopener noreferrer" className="p-2 rounded transition-colors" style={{ background: "oklch(0.14 0 0)", color: "oklch(0.6 0 0)" }} aria-label="Facebook">
                   <Facebook size={16} />
                 </a>
-                <a href="https://www.instagram.com/mrblack_apl/" target="_blank" rel="noopener noreferrer" className="p-2 rounded transition-colors" style={{ background: "oklch(0.14 0 0)", color: "oklch(0.6 0 0)" }} aria-label="Instagram">
+                <a href="https://www.instagram.com/mr.black_apl" target="_blank" rel="noopener noreferrer" className="p-2 rounded transition-colors" style={{ background: "oklch(0.14 0 0)", color: "oklch(0.6 0 0)" }} aria-label="Instagram">
                   <Instagram size={16} />
                 </a>
                 <a href="https://www.tiktok.com/@mrblackapl" target="_blank" rel="noopener noreferrer" className="p-2 rounded transition-colors" style={{ background: "oklch(0.14 0 0)", color: "oklch(0.6 0 0)" }} aria-label="TikTok">
