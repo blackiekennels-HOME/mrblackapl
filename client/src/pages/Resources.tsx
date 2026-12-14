@@ -50,14 +50,16 @@ export function useResourceSEO(title: string, description: string, path: string,
 }
 
 export function EditorialNotice() {
-  return <p className="mt-2 text-xs" style={{ color: "oklch(0.58 0 0)" }}>Illustrative editorial photograph — not a Mr. Black APL rescue case or adoption listing.</p>;
+  return <p className="mt-2 text-xs" style={{ color: "oklch(0.58 0 0)" }}>Photos labeled “Mr. Black APL photo” are from the League’s archive. Other images are illustrative stock and do not depict League cases or animals available for adoption.</p>;
 }
 
 function Cover({ image, alt, title, compact = false }: { image: string; alt: string; title: string; compact?: boolean }) {
+  const isAplPhoto = image.includes("/apl-");
   return image ? (
     <div className="relative overflow-hidden" style={{ aspectRatio: compact ? "16 / 10" : "16 / 8", background: "#171717" }}>
       <img src={image} alt={alt} loading="lazy" className="h-full w-full object-cover" />
-      <span className="absolute left-3 top-3 rounded px-2 py-1 text-[0.65rem] font-semibold uppercase tracking-wider" style={{ background: "rgba(0,0,0,.78)", color: "#f5f5f5" }}>Illustrative stock photo</span>
+      <span className="absolute left-3 top-3 rounded px-2 py-1 text-[0.65rem] font-semibold uppercase tracking-wider" style={{ background: "rgba(0,0,0,.78)", color: "#f5f5f5" }}>{isAplPhoto ? "Mr. Black APL photo" : "Illustrative stock photo"}</span>
+      {isAplPhoto && <img src="/logo.png" alt="" aria-hidden="true" className="absolute bottom-3 right-3 h-8 w-8 rounded-full bg-black/60 p-1 object-contain opacity-90" />}
     </div>
   ) : (
     <div aria-label={title + " branded illustration"} className="flex items-center justify-center overflow-hidden" style={{ aspectRatio: compact ? "16 / 10" : "16 / 8", background: "radial-gradient(ellipse at 50% 35%, #30220c, #101010 70%)", borderBottom: "1px solid rgba(228,144,0,.25)" }}>

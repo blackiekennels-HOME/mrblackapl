@@ -33,7 +33,7 @@ export default function Blog() {
             <div className="gold-line" />
             <h2 className="mt-3 text-3xl font-bold text-white" style={{ fontFamily: "'Playfair Display', serif" }}>Guides & <span style={{ color: "#E49000" }}>stories</span></h2>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed" style={{ color: "oklch(0.62 0 0)" }}>
-              Photographs on this page are licensed editorial images used for illustration. They do not represent Mr. Black APL animals, volunteers, rescue cases or historical events.
+              Photos labeled “Mr. Black APL photo” come from the League’s own archive. Other images are illustrative stock and do not depict League cases, volunteers or animals available for adoption.
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{articles.map((article) => <ArticleCard key={article.slug} article={article} />)}</div>

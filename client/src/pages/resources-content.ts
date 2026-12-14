@@ -22,11 +22,11 @@ export type ResourceArticle = {
 
 export const resourceCategories = [
   { slug: "adoption", title: "Adoption & Responsible Pet Ownership", description: "Thoughtful guidance for welcoming an animal into your home and caring for them well.", image: "/images/resources/adoption-editorial.jpg", alt: "A Black woman gently greets a dog outdoors in an editorial photograph.", icon: "heart" },
-  { slug: "volunteer-academy", title: "Volunteer Academy", description: "Practical learning paths for people supporting animal welfare in their communities.", image: "/images/resources/volunteer-learning-editorial.jpg", alt: "A Black woman works beside a dog in an editorial photograph.", icon: "users" },
+  { slug: "volunteer-academy", title: "Volunteer Academy", description: "Practical learning paths for people supporting animal welfare in their communities.", image: "/images/resources/apl-team-walking-dogs.jpg", alt: "A Mr. Black APL handler walks with several dogs in an outdoor yard in Kenya.", icon: "users" },
   { slug: "animal-welfare", title: "Animal Welfare & Education", description: "Clear, compassionate information to help animals and the people who care for them.", image: "/images/resources/veterinary-care-editorial.jpg", alt: "A Black veterinary professional examines a dog with a colleague in an editorial photograph.", icon: "paw" },
   { slug: "league-resources", title: "League Resources", description: "Learn how Mr. Black APL connects animals, caregivers, volunteers and professionals.", image: "/images/resources/kenya-dog-editorial.jpg", alt: "A small white dog sits outdoors in Nairobi in an editorial photograph.", icon: "book" },
   { slug: "our-story", title: "Our Story & History", description: "The values and personal story that continue to shape the League.", image: "", alt: "", icon: "legacy" },
-  { slug: "impact-stories", title: "Impact Stories & Community", description: "Ways local connections, shared knowledge and community care can make a difference.", image: "/images/resources/adoption-editorial.jpg", alt: "A Black woman spends a quiet moment with a dog outdoors in an editorial photograph.", icon: "community" },
+  { slug: "impact-stories", title: "Impact Stories & Community", description: "Ways local connections, shared knowledge and community care can make a difference.", image: "/images/resources/apl-team-walking-dogs.jpg", alt: "A Mr. Black APL handler walks with several dogs in an outdoor yard in Kenya.", icon: "community" },
 ] as const;
 
 export const articles: ResourceArticle[] = [
@@ -93,8 +93,8 @@ export const articles: ResourceArticle[] = [
     category: "Volunteer Academy",
     categorySlugs: ["volunteer-academy", "impact-stories"],
     date: "2026-12-14",
-    image: "/images/resources/volunteer-learning-editorial.jpg",
-    imageAlt: "A Black woman works beside a dog; an illustrative stock photograph, not a Mr. Black APL volunteer or case.",
+    image: "/images/resources/apl-team-walking-dogs.jpg",
+    imageAlt: "A Mr. Black APL handler walks with several dogs in an outdoor yard in Kenya.",
     featured: true,
     blocks: [
       { heading: "Be a reliable connector", paragraphs: ["A county coordinator helps people find the right next contact. The role is built on calm communication, accurate information and realistic expectations; it does not require one person to solve every situation alone."] },
@@ -166,8 +166,8 @@ export const articles: ResourceArticle[] = [
     category: "Volunteer Academy",
     categorySlugs: ["volunteer-academy", "league-resources", "impact-stories"],
     date: "2026-12-14",
-    image: "/images/resources/volunteer-learning-editorial.jpg",
-    imageAlt: "A Black woman works alongside a dog; an editorial stock photo, not a Mr. Black APL volunteer.",
+    image: "/images/resources/apl-team-walking-dogs.jpg",
+    imageAlt: "A Mr. Black APL handler walks with several dogs in an outdoor yard in Kenya.",
     blocks: [
       { heading: "There are many ways to contribute", paragraphs: ["Animal welfare depends on people sharing their time, skills and local knowledge. Mr. Black APL's connector model brings together volunteers, caregivers, adopters and professionals; roles are coordinated around current needs and individual capacity."] },
       { heading: "Explore possible roles", bullets: ["County Rescue Coordinator: listen, document and connect local people.", "Rescue and Rehabilitation Coordinator: coordinate next steps with caregivers and veterinary professionals.", "Rehoming Coordinator: support clear conversations between current caregivers and potential adopters.", "Foster Coordinator: connect suitable temporary homes and keep communication moving.", "Communications and Community Support: share accurate information and support respectful outreach.", "Partnerships and Fundraising: help identify and approach aligned community partners."] },
