@@ -32,6 +32,7 @@ function Router() {
         <Route path="/rehabilitation" component={Rehabilitation} />
         <Route path="/adoption" component={Adoption} />
         <Route path="/adoption-policy" component={AdoptionPolicy} />
+        <Route path="/privacy-policy" component={PrivacyPolicy} />
         <Route path="/foster" component={Foster} />
         <Route path="/volunteer" component={VolunteerHub} />
         <Route path="/donate" component={Donate} />
