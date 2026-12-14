@@ -56,7 +56,7 @@ export default function Adoption() {
   return (
     <div>
       <section className="relative py-28" style={{ background: "oklch(0.08 0 0)" }}>
-        <div className="absolute inset-0 bg-cover bg-center opacity-25" style={{ backgroundImage: `url(/images/resources/apl-puppy-adoption.svg)` }} />
+        <div className="absolute inset-0 bg-cover bg-center opacity-25" style={{ backgroundImage: `url(/images/resources/apl-adoption-white-dog.svg)` }} />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to right, oklch(0.08 0 0 / 0.95) 0%, oklch(0.08 0 0 / 0.5) 100%)" }} />
         <div className="absolute bottom-4 right-4 z-10 flex items-center gap-2 rounded-full bg-black/60 px-3 py-1.5 text-[10px] uppercase tracking-wider text-white/75">
           <img src="/logo.png" alt="" aria-hidden="true" className="h-6 w-6 rounded-full object-contain" />
