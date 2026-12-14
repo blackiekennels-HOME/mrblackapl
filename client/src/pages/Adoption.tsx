@@ -2,7 +2,6 @@ import { ButtonWithLoader } from "@/components/ButtonWithLoader";
 import { useState, useEffect } from "react";
 import { Link } from "wouter";
 import { Heart, CheckCircle, ChevronRight, ArrowRight } from "lucide-react";
-import PhotoGallery from "@/components/PhotoGallery";
 
 const WHATSAPP_ADOPT = "https://wa.me/254794277833?text=Hello%20Mr.%20Black%20APL%2C%20I%20am%20interested%20in%20adopting%20an%20animal.";
 
@@ -26,30 +25,12 @@ const adoptionRoles = [
 ];
 
 const steps = [
-  { step: "01", title: "Browse Animals", desc: "View our available animals and find one that matches your lifestyle and family." },
+  { step: "01", title: "Ask About Availability", desc: "Contact the League to ask about current rehoming conversations and caregivers." },
   { step: "02", title: "Apply to Adopt", desc: "Complete our adoption application form with details about your home and lifestyle." },
   { step: "03", title: "Home Check", desc: "Our team conducts a friendly home visit to ensure a safe environment for the animal." },
   { step: "04", title: "Meet & Greet", desc: "Spend time with your chosen animal to ensure a good match before finalising." },
   { step: "05", title: "Welcome Home", desc: "Collect your new family member with all their medical records and care guidance." },
 ];
-
-const animals = [
-  { name: "Kali", breed: "German Shepherd Mix", age: "2 years", gender: "Male", img: "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&q=80", desc: "Energetic and loyal. Great with children and other dogs. Fully vaccinated.", tags: ["Vaccinated", "Good with kids", "Active"] },
-  { name: "Amara", breed: "Labrador Mix", age: "1 year", gender: "Female", img: "https://images.unsplash.com/photo-1552053831-71594a27632d?w=400&q=80", desc: "Gentle and affectionate. Loves cuddles and long walks. Great first dog.", tags: ["Vaccinated", "Gentle", "First-time owner"] },
-  { name: "Simba", breed: "Boerboel Mix", age: "3 years", gender: "Male", img: "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=400&q=80", desc: "Calm and protective. Perfect for a family home with a garden.", tags: ["Vaccinated", "Calm", "Family dog"] },
-  { name: "Luna", breed: "Mixed Breed", age: "6 months", gender: "Female", img: "https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=400&q=80", desc: "Playful puppy full of energy. Loves to learn and play.", tags: ["Puppy", "Playful", "Trainable"] },
-  { name: "Rex", breed: "Rottweiler Mix", age: "4 years", gender: "Male", img: "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400&q=80", desc: "Loyal and intelligent. Needs an experienced owner with space.", tags: ["Vaccinated", "Experienced owner", "Loyal"] },
-  { name: "Bella", breed: "Cocker Spaniel Mix", age: "2 years", gender: "Female", img: "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&q=80", desc: "Sweet and gentle. Perfect apartment dog. Gets along with cats.", tags: ["Vaccinated", "Apartment-friendly", "Cat-friendly"] },
-];
-
-// Photo gallery data for animals
-const adoptionPhotos = animals.map((animal) => ({
-  id: animal.name.toLowerCase(),
-  src: animal.img,
-  alt: `${animal.name} — ${animal.breed} available for adoption`,
-  title: `${animal.name} (${animal.breed})`,
-  category: animal.age.includes("months") ? "Puppies" : "Adult Dogs",
-}));
 
 export default function Adoption() {
   useScrollReveal();
@@ -70,7 +51,7 @@ export default function Adoption() {
               Adopt a <span style={{ color: "oklch(0.72 0.18 75)" }}>Rescued</span> Animal
             </h1>
             <p style={{ color: "oklch(0.7 0 0)", lineHeight: "1.8", fontSize: "1.1rem", fontFamily: "'Source Sans 3', sans-serif", marginBottom: "2rem" }}>
-              Every animal in our care has a story. They've been rescued, rehabilitated, and are ready to fill your home with unconditional love. Choose adoption — choose to save a life.
+              Mr. Black APL helps connect people considering rehoming with potential adopters and caregivers. Ask us about current arrangements; availability is confirmed directly with the people caring for each animal.
             </p>
             <div className="flex flex-wrap gap-3">
               <a href="https://forms.gle/hgmicEbd8J6Ro7xJ6" target="_blank" rel="noopener noreferrer">
@@ -94,7 +75,7 @@ export default function Adoption() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 fade-up">
             {[
               { title: "Save a Life", desc: "Every adoption directly saves an animal from suffering and creates space for another rescue." },
-              { title: "Fully Vetted", desc: "All our animals are vaccinated, dewormed, and health-checked before adoption." },
+              { title: "Ask About Health Records", desc: "Discuss the individual animal’s veterinary history and care with their current caregiver." },
               { title: "Ongoing Support", desc: "We provide post-adoption support, guidance, and follow-up to ensure a smooth transition." },
             ].map((item, i) => (
               <div key={i} className="apl-card p-6 text-center" style={{ transitionDelay: `${i * 80}ms` }}>
@@ -107,20 +88,23 @@ export default function Adoption() {
         </div>
       </section>
 
-      {/* Photo Gallery Section */}
-      <section className="py-20" style={{ background: "oklch(0.08 0 0)" }}>
-        <div className="container">
-          <div className="mb-12">
-            <div className="section-label fade-up">Meet Our Animals</div>
+      {/* Current availability */}
+      <section className="py-16" style={{ background: "oklch(0.08 0 0)" }}>
+        <div className="container max-w-4xl">
+          <div className="apl-card p-7 md:p-9 fade-up">
+            <div className="section-label">Current availability</div>
             <div className="gold-line" />
-            <h2 style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900, fontSize: "clamp(1.8rem, 4vw, 2.8rem)", color: "white", marginTop: "0.5rem", marginBottom: "0.5rem" }}>
-              Animals Ready for <span style={{ color: "oklch(0.72 0.18 75)" }}>Adoption</span>
+            <h2 style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900, fontSize: "clamp(1.8rem, 3.5vw, 2.5rem)", color: "white", marginTop: "0.5rem" }}>
+              Ask About Animals Seeking a Home
             </h2>
             <p style={{ color: "oklch(0.65 0 0)", lineHeight: "1.7", fontFamily: "'Source Sans 3', sans-serif", marginTop: "1rem" }}>
-              Click any photo to view the full gallery. Each animal has been fully vaccinated, health-checked, and is ready to become part of your family.
+              We do not publish a live animal listing here. Contact the League to ask about current rehoming conversations. Each animal’s availability, health history and care arrangements are confirmed with their current caregiver.
             </p>
+            <a href={WHATSAPP_ADOPT} target="_blank" rel="noopener noreferrer" className="btn-gold mt-6 inline-flex items-center gap-2">
+              <Heart size={16} /> Ask About Current Availability <ArrowRight size={14} />
+            </a>
+            <p className="mt-4 text-xs" style={{ color: "oklch(0.55 0 0)" }}>Archive photographs on this site illustrate the League’s work and are not adoption listings.</p>
           </div>
-          <PhotoGallery photos={adoptionPhotos} columns={3} showCategories={true} />
         </div>
       </section>
 
