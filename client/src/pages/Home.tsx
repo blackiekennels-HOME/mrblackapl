@@ -4,7 +4,7 @@ import { ArrowRight, Heart, Shield, Users, AlertTriangle, Star, ChevronRight, Ho
 
 const WHATSAPP_URL = "https://wa.me/254794277833?text=Hello%20Mr.%20Black%20APL%2C%20I%20need%20help%20with%20an%20animal.";
 const TIKTOK_URL = "https://www.tiktok.com/@mrblackapl";
-const INSTAGRAM_URL = "https://www.instagram.com/mrblack_apl/";
+const INSTAGRAM_URL = "https://www.instagram.com/mr.black_apl";
 const WHATSAPP_ADOPTION_URL = "https://wa.me/254794277833?text=Hello%20Mr.%20Black%20APL.%20I%27m%20interested%20in%20adopting%20an%20animal%20and%20would%20like%20assistance%20from%20your%20adoption%20team.";
 
 function useScrollReveal() {
