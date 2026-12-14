@@ -26,7 +26,7 @@ export const resourceCategories = [
   { slug: "animal-welfare", title: "Animal Welfare & Education", description: "Clear, compassionate information to help animals and the people who care for them.", image: "/images/resources/veterinary-care-editorial.jpg", alt: "A Black veterinary professional examines a dog with a colleague in an editorial photograph.", icon: "paw" },
   { slug: "league-resources", title: "League Resources", description: "Learn how Mr. Black APL connects animals, caregivers, volunteers and professionals.", image: "/images/resources/kenya-dog-editorial.jpg", alt: "A small white dog sits outdoors in Nairobi in an editorial photograph.", icon: "book" },
   { slug: "our-story", title: "Our Story & History", description: "The values and personal story that continue to shape the League.", image: "", alt: "", icon: "legacy" },
-  { slug: "impact-stories", title: "Impact Stories & Community", description: "Ways local connections, shared knowledge and community care can make a difference.", image: "/images/resources/apl-team-walking-dogs.jpg", alt: "A Mr. Black APL handler walks with several dogs in an outdoor yard in Kenya.", icon: "community" },
+  { slug: "impact-stories", title: "Impact Stories & Community", description: "Ways local connections, shared knowledge and community care can make a difference.", image: "/images/resources/apl-community-cats.svg", alt: "Mr. Black APL archive photograph of a litter of kittens; a past photo, not an adoption listing.", icon: "community" },
 ] as const;
 
 export const articles: ResourceArticle[] = [
@@ -56,8 +56,8 @@ export const articles: ResourceArticle[] = [
     category: "Adoption & Responsible Pet Ownership",
     categorySlugs: ["adoption", "animal-welfare"],
     date: "2026-12-14",
-    image: "/images/resources/apl-puppy-adoption.svg",
-    imageAlt: "A caregiver holds a young black-and-white puppy; archive photography from Mr. Black APL, not a current adoption listing.",
+    image: "/images/resources/apl-ready-to-adopt.svg",
+    imageAlt: "A Mr. Black APL archive photograph of a cat beside a young dog; an editorial image, not a current adoption listing.",
     featured: true,
     blocks: [
       { heading: "Start with the commitment", paragraphs: ["Adoption is a relationship that can last for many years. Before you begin, think about the daily care an animal needs and the changes your household may experience over time. Choose with care rather than urgency."] },
@@ -75,8 +75,8 @@ export const articles: ResourceArticle[] = [
     category: "League Resources",
     categorySlugs: ["league-resources", "adoption"],
     date: "2026-12-14",
-    image: "/images/resources/kenya-dog-editorial.jpg",
-    imageAlt: "A small white dog outdoors in Nairobi; this editorial image does not show an animal currently available through Mr. Black APL.",
+    image: "/images/resources/apl-adoption-process.svg",
+    imageAlt: "Mr. Black APL archive photograph of a puppy with a cat; not a current adoption listing.",
     blocks: [
       { heading: "A connector, not a shelter", paragraphs: ["Mr. Black APL currently works as a connector between animals needing help, potential adopters, foster homes, animal owners, volunteers and veterinary professionals. The League does not currently operate a permanent physical shelter. An animal pictured in an editorial photograph is not an adoption listing."] },
       { heading: "Begin with a conversation", paragraphs: ["Contact the League through the adoption page to ask about animals and current arrangements. Share enough about your household and experience to help the people involved consider whether a match may be suitable."] },
@@ -93,8 +93,8 @@ export const articles: ResourceArticle[] = [
     category: "Volunteer Academy",
     categorySlugs: ["volunteer-academy", "impact-stories"],
     date: "2026-12-14",
-    image: "/images/resources/apl-team-walking-dogs.jpg",
-    imageAlt: "A Mr. Black APL handler walks with several dogs in an outdoor yard in Kenya.",
+    image: "/images/resources/apl-county-coordinator.svg",
+    imageAlt: "Mr. Black APL archive photograph of several young dogs together; illustrative, not a current adoption listing.",
     featured: true,
     blocks: [
       { heading: "Be a reliable connector", paragraphs: ["A county coordinator helps people find the right next contact. The role is built on calm communication, accurate information and realistic expectations; it does not require one person to solve every situation alone."] },
@@ -166,8 +166,8 @@ export const articles: ResourceArticle[] = [
     category: "Volunteer Academy",
     categorySlugs: ["volunteer-academy", "league-resources", "impact-stories"],
     date: "2026-12-14",
-    image: "/images/resources/apl-team-walking-dogs.jpg",
-    imageAlt: "A Mr. Black APL handler walks with several dogs in an outdoor yard in Kenya.",
+    image: "/images/resources/apl-volunteer-guide.svg",
+    imageAlt: "Mr. Black APL archive photograph of two young dogs together; illustrative, not a current adoption listing.",
     blocks: [
       { heading: "There are many ways to contribute", paragraphs: ["Animal welfare depends on people sharing their time, skills and local knowledge. Mr. Black APL's connector model brings together volunteers, caregivers, adopters and professionals; roles are coordinated around current needs and individual capacity."] },
       { heading: "Explore possible roles", bullets: ["County Rescue Coordinator: listen, document and connect local people.", "Rescue and Rehabilitation Coordinator: coordinate next steps with caregivers and veterinary professionals.", "Rehoming Coordinator: support clear conversations between current caregivers and potential adopters.", "Foster Coordinator: connect suitable temporary homes and keep communication moving.", "Communications and Community Support: share accurate information and support respectful outreach.", "Partnerships and Fundraising: help identify and approach aligned community partners."] },
