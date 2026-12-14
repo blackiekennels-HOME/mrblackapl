@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "wouter";
+import { Link, useRoute } from "wouter";
 import { ArrowLeft, ArrowRight, BookOpen, CalendarDays, Heart, HeartHandshake, PawPrint, Search, Share2, ShieldCheck, Users } from "lucide-react";
 import type { ResourceArticle } from "./resources-content";
 import { academyPaths, articles, getArticle, getCategory, resourceCategories } from "./resources-content";
@@ -293,15 +293,18 @@ export function ResourceArticlePage({ slug }: { slug: string }) {
   );
 }
 
-export function ResourceCategoryRoute(params: { slug: string }) {
-  return <ResourceCategoryPage slug={params.slug} />;
+export function ResourceCategoryRoute() {
+  const [, params] = useRoute("/resources/category/:slug");
+  return <ResourceCategoryPage slug={params.slug || ""} />;
 }
 
-export function ResourceArticleRoute(params: { slug: string }) {
-  return <ResourceArticlePage slug={params.slug} />;
+export function ResourceArticleRoute() {
+  const [, params] = useRoute("/resources/:slug");
+  return <ResourceArticlePage slug={params.slug || ""} />;
 }
 
-export function AcademyPathRoute(params: { academySlug: string }) {
-  return <AcademyPathPage slug={params.academySlug} />;
+export function AcademyPathRoute() {
+  const [, params] = useRoute("/resources/academy/:academySlug");
+  return <AcademyPathPage slug={params.academySlug || ""} />;
 }
 
