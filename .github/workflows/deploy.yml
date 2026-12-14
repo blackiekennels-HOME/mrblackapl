@@ -37,7 +37,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build website
-        run: pnpm exec vite build
+        run: pnpm run build:pages
 
       - name: Verify deployment files
         run: |

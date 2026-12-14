@@ -1,64 +1,29 @@
-# Custom Domain Guide: GitHub Pages
+# Custom Domain: GitHub Pages to Cloudflare Pages
 
-The production site is deployed with GitHub Actions to GitHub Pages.
-The repository's custom domain is **`mrblackapl.co.ke`**.
+The domain `mrblackapl.co.ke` currently points to GitHub Pages. Keep it there
+until the Cloudflare Pages preview deployment works.
 
-## Configure DNS
+## Prepare Cloudflare DNS
 
-At the domain registrar, remove old hosting A, CNAME, and nameserver records
-that conflict with GitHub Pages. Keep existing MX and TXT records for email and
-domain verification.
+1. Add `mrblackapl.co.ke` as a site (zone) in Cloudflare.
+2. Let Cloudflare scan/import the existing DNS records.
+3. Compare the imported records with the registrar's records. Preserve all
+   email-related MX, SPF, DKIM, and other TXT records.
+4. Create a Cloudflare Pages project and test its `*.pages.dev` address.
+5. In that Pages project, add `mrblackapl.co.ke` under **Custom domains** and
+   follow the exact DNS instructions Cloudflare displays.
+6. Only after the Pages custom domain is provisioned, change the domain's
+   nameservers at the registrar to the two Cloudflare nameservers assigned to
+   this zone.
+7. In Cloudflare DNS, remove the old GitHub Pages A records when Cloudflare's
+   Pages setup has provided the replacement record. Do not remove mail records.
+8. Verify `https://mrblackapl.co.ke/`, `https://www.mrblackapl.co.ke/` if
+   configured, and email delivery.
 
-For the apex domain, create four A records:
+The old GitHub Pages A records are `185.199.108.153`, `185.199.109.153`,
+`185.199.110.153`, and `185.199.111.153`. They are for the existing host, not
+Cloudflare Pages. Do not guess replacement IP addresses; use the values shown
+in Cloudflare.
 
-```text
-185.199.108.153
-185.199.109.153
-185.199.110.153
-185.199.111.153
-```
-
-For `www.mrblackapl.co.ke`, create a CNAME record:
-
-```text
-www -> blackiekennels-HOME.github.io
-```
-
-Do not change nameservers for this setup. GitHub Pages reads the `CNAME` file in
-this repository.
-
-## Configure GitHub
-
-1. Open **Settings → Pages** in this repository.
-2. Set the custom domain to `mrblackapl.co.ke`.
-3. Enable **Enforce HTTPS** after DNS verification succeeds.
-4. Run the **Deploy Mr. Black APL to GitHub Pages** workflow.
-
-The workflow builds the Vite site and deploys `dist/public`. It verifies that
-`dist/public/CNAME` contains `mrblackapl.co.ke` before publishing.
-
-## Verify
-
-Allow DNS propagation time (usually minutes to 48 hours), then check:
-
-- `https://blackiekennels-HOME.github.io/mrblackapl/`
-- `https://mrblackapl.co.ke/`
-- `https://www.mrblackapl.co.ke/`
-
-The default GitHub Pages URL may redirect to the custom domain after Pages
-finishes verifying it.
-
-## Troubleshooting
-
-If DNS does not resolve:
-
-1. Remove conflicting apex A/AAAA/CNAME records.
-2. Confirm the four GitHub Pages A records and the `www` CNAME are saved.
-3. Confirm the custom domain remains enabled in repository Pages settings.
-4. Wait for propagation and retry with a private browser window.
-
-If DNS resolves but HTTPS fails:
-
-1. In **Settings → Pages**, remove and re-enter the custom domain.
-2. Wait for GitHub to issue the certificate.
-3. Do not enable HTTPS enforcement until certificate provisioning completes.
+Nameserver and DNS changes may take time to propagate. Keep the GitHub Pages
+deployment available during the transition so the old host remains a fallback.
