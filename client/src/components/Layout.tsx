@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
-import { Menu, X, Phone, Mail, MapPin, Facebook, Instagram, Twitter, Heart } from "lucide-react";
+import { Menu, X, Phone, Mail, MapPin, Facebook, Instagram, Twitter, Heart, Music2 } from "lucide-react";
 
 const WHATSAPP_NUMBER = "254794277833";
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=Hello%20Mr.%20Black%20APL%2C%20I%20need%20help%20with%20an%20animal.`;
@@ -184,8 +184,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 <a href="https://facebook.com/mrblackapl" target="_blank" rel="noopener noreferrer" className="p-2 rounded transition-colors" style={{ background: "oklch(0.14 0 0)", color: "oklch(0.6 0 0)" }} aria-label="Facebook">
                   <Facebook size={16} />
                 </a>
-                <a href="https://instagram.com/mrblackapl" target="_blank" rel="noopener noreferrer" className="p-2 rounded transition-colors" style={{ background: "oklch(0.14 0 0)", color: "oklch(0.6 0 0)" }} aria-label="Instagram">
+                <a href="https://www.instagram.com/mrblack_apl/" target="_blank" rel="noopener noreferrer" className="p-2 rounded transition-colors" style={{ background: "oklch(0.14 0 0)", color: "oklch(0.6 0 0)" }} aria-label="Instagram">
                   <Instagram size={16} />
+                </a>
+                <a href="https://www.tiktok.com/@mrblackapl" target="_blank" rel="noopener noreferrer" className="p-2 rounded transition-colors" style={{ background: "oklch(0.14 0 0)", color: "oklch(0.6 0 0)" }} aria-label="TikTok">
+                  <Music2 size={16} />
                 </a>
                 <a href="https://twitter.com/mrblackapl" target="_blank" rel="noopener noreferrer" className="p-2 rounded transition-colors" style={{ background: "oklch(0.14 0 0)", color: "oklch(0.6 0 0)" }} aria-label="Twitter">
                   <Twitter size={16} />
