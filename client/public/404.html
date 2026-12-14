@@ -8,8 +8,17 @@
       // Preserve client-side routes when GitHub Pages serves its 404 page.
       (function () {
         var path = window.location.pathname;
-        var isFileRequest = /\.[^/]+$/.test(path);
+        if (path === "/mrblackapl" || path === "/mrblackapl/") {
+          try {
+            window.sessionStorage.removeItem("redirect");
+          } catch (error) {
+            // Continue to the canonical homepage if storage is unavailable.
+          }
+          window.location.replace("/");
+          return;
+        }
 
+        var isFileRequest = /\.[^/]+$/.test(path);
         if (path !== "/" && !isFileRequest) {
           var requestedUrl = path + window.location.search + window.location.hash;
           try {
