@@ -52,6 +52,7 @@ export default function AdoptionPolicy() {
           <div className="flex flex-wrap justify-center gap-3">
             <Link href="/adoption"><span className="btn-gold">Explore Adoption <ArrowRight size={15}/></span></Link>
             <Link href="/donate"><span className="btn-outline-gold">Support Our Mission</span></Link>
+            <Link href="/privacy-policy"><span className="btn-outline-gold">Read Privacy Policy</span></Link>
           </div>
         </div>
       </div>
