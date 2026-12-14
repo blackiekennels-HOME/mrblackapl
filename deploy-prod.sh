@@ -273,7 +273,7 @@ print_info "Your site will be updated shortly at:"
 echo "  https://mrblackapl.co.ke"
 echo ""
 print_info "View your GitHub repository:"
-echo "  https://github.com/yourusername/mrblackapl"
+echo "  https://github.com/blackiekennels-HOME/mrblackapl"
 echo ""
 
 # Recent commits

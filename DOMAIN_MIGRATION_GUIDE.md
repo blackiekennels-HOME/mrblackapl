@@ -5,9 +5,9 @@ The repository's custom domain is **`mrblackapl.co.ke`**.
 
 ## Configure DNS
 
-At the domain registrar, remove old WordPress or Manus A, CNAME, and nameserver
-records that conflict with GitHub Pages. Keep existing MX and TXT records for
-email and domain verification.
+At the domain registrar, remove old hosting A, CNAME, and nameserver records
+that conflict with GitHub Pages. Keep existing MX and TXT records for email and
+domain verification.
 
 For the apex domain, create four A records:
 
@@ -24,8 +24,8 @@ For `www.mrblackapl.co.ke`, create a CNAME record:
 www -> blackiekennels-HOME.github.io
 ```
 
-Do not change nameservers to Manus nameservers. This deployment uses GitHub Pages,
-and GitHub Pages reads the `CNAME` file in this repository.
+Do not change nameservers for this setup. GitHub Pages reads the `CNAME` file in
+this repository.
 
 ## Configure GitHub
 

@@ -1,56 +1,15 @@
 # Implementation Guide: Remaining Features
 
-This guide covers three remaining features that require your input or external service setup:
+This guide covers optional site improvements and third-party integrations.
 
 ---
 
-## 1. Paystack Integration (Donations)
+## 1. Paystack Donations
 
-The Donate page is ready with Paystack UI, but requires your Paystack API keys.
-
-### Setup Steps
-
-1. **Create Paystack Account**
-   - Visit https://dashboard.paystack.com/signup
-   - Complete registration and KYC verification
-   - Verify your business details
-
-2. **Get Your API Keys**
-   - Log in to Paystack Dashboard
-   - Go to **Settings** → **API Keys & Webhooks**
-   - Copy your **Public Key** (starts with `pk_live_`)
-
-3. **Add Public Key to Website**
-   - Open `/home/ubuntu/mrblackapl/client/src/pages/Donate.tsx`
-   - Find line 8: `const PAYSTACK_KEY = "pk_live_your_paystack_key";`
-   - Replace with your actual public key:
-     ```javascript
-     const PAYSTACK_KEY = "pk_live_YOUR_ACTUAL_KEY_HERE";
-     ```
-   - Save and redeploy
-
-4. **Test Payment Flow**
-   - Use Paystack test keys first (starts with `pk_test_`)
-   - Process a test transaction
-   - Verify payment appears in Paystack Dashboard
-
-### Paystack Features Already Integrated
-
-✅ **Preset donation amounts** (KES 50, 100, 500, 1000, 5000, 10000)  
-✅ **Custom amount input**  
-✅ **One-time & recurring options** (Monthly, Quarterly, Annual)  
-✅ **Secure payment modal**  
-✅ **Success/error handling**  
-✅ **M-PESA Paybill instructions** (KES 4157649)
-
-### Webhook Setup (Optional but Recommended)
-
-To receive payment notifications:
-
-1. In Paystack Dashboard, go to **Settings** → **API Keys & Webhooks**
-2. Add webhook URL: `https://mrblackapl.co.ke/api/webhooks/paystack`
-3. Select events: `charge.success`, `charge.failed`
-4. Save
+The Donate page uses Paystack-hosted payment links configured in
+`client/src/pages/Donate.tsx`; it does not use a public API key or a webhook.
+See [PAYSTACK_PUBLIC_KEY_SETUP.md](PAYSTACK_PUBLIC_KEY_SETUP.md) before changing
+the donation integration.
 
 ---
 
@@ -61,7 +20,7 @@ Add a scrolling ticker to the header showing upcoming events.
 ### Implementation
 
 1. **Create Ticker Component**
-   - File: `/home/ubuntu/mrblackapl/client/src/components/EventTicker.tsx`
+   - File: `client/src/components/EventTicker.tsx`
    - Shows next 3 upcoming events
    - Auto-scrolls every 5 seconds
    - Clickable to navigate to Events page
@@ -101,7 +60,7 @@ Add a scrolling ticker to the header showing upcoming events.
    ```
 
 3. **Add to Layout**
-   - Open `/home/ubuntu/mrblackapl/client/src/components/Layout.tsx`
+   - Open `client/src/components/Layout.tsx`
    - Import EventTicker at top
    - Add `<EventTicker />` above the main navigation
 
@@ -119,7 +78,7 @@ Add a tribute section to the Home page honoring Blackie, the inspiration behind 
 ### Implementation
 
 1. **Create Blackie Section Component**
-   - File: `/home/ubuntu/mrblackapl/client/src/components/BlackieHero.tsx`
+   - File: `client/src/components/BlackieHero.tsx`
    - Large hero image of Blackie
    - Emotional story text
    - Call-to-action: "Continue Blackie's Legacy"
@@ -172,15 +131,15 @@ Add a tribute section to the Home page honoring Blackie, the inspiration behind 
    ```
 
 3. **Add to Home Page**
-   - Open `/home/ubuntu/mrblackapl/client/src/pages/Home.tsx`
+   - Open `client/src/pages/Home.tsx`
    - Import BlackieHero component
    - Add section after the hero, before programs section
 
 4. **Image Requirements**
    - High-quality photo of Blackie
    - Minimum 800x600px
-   - Upload via `manus-upload-file --webdev blackie-photo.jpg`
-   - Use returned URL in component
+   - Add the image to `client/public/`
+   - Reference it from the site with a root-relative URL, such as `/blackie-photo.jpg`
 
 ---
 
@@ -212,7 +171,7 @@ The newsletter popup is **fully functional** and ready to use!
 1. **Option A: Mailchimp (Recommended)**
    - Create account at https://mailchimp.com
    - Get API key from Account Settings
-   - Update `/home/ubuntu/mrblackapl/client/src/components/NewsletterPopup.tsx`
+   - Update `client/src/components/NewsletterPopup.tsx`
    - Replace form submission with API call
 
 2. **Option B: Zapier**
@@ -242,18 +201,15 @@ The newsletter popup is **fully functional** and ready to use!
 
 1. Create Google Analytics account at https://analytics.google.com
 2. Get your Measurement ID (starts with `G-`)
-3. The site already loads analytics via `VITE_ANALYTICS_ENDPOINT`
-4. No additional setup needed — tracking is automatic
+3. Configure the analytics provider's script and site ID before enabling tracking.
 
 ---
 
 ## Priority Implementation Order
 
-1. **First:** Paystack API keys (enables donations)
-2. **Second:** Domain migration (makes site live)
-3. **Third:** Header ticker (improves engagement)
-4. **Fourth:** Blackie section (emotional connection)
-5. **Fifth:** Newsletter email service (grows mailing list)
+1. **First:** Keep the existing Paystack payment links tested and current.
+2. **Next:** Implement optional engagement features such as the event ticker.
+3. **Then:** Connect the newsletter form to an email service if desired.
 
 ---
 
@@ -261,13 +217,13 @@ The newsletter popup is **fully functional** and ready to use!
 
 | Feature | File Path |
 |---------|-----------|
-| Donate Page | `/home/ubuntu/mrblackapl/client/src/pages/Donate.tsx` |
-| Volunteer Hub | `/home/ubuntu/mrblackapl/client/src/pages/VolunteerHub.tsx` |
-| Events Page | `/home/ubuntu/mrblackapl/client/src/pages/Events.tsx` |
-| Newsletter Popup | `/home/ubuntu/mrblackapl/client/src/components/NewsletterPopup.tsx` |
-| Layout | `/home/ubuntu/mrblackapl/client/src/components/Layout.tsx` |
-| Home Page | `/home/ubuntu/mrblackapl/client/src/pages/Home.tsx` |
-| Global CSS | `/home/ubuntu/mrblackapl/client/src/index.css` |
+| Donate Page | `client/src/pages/Donate.tsx` |
+| Volunteer Hub | `client/src/pages/VolunteerHub.tsx` |
+| Events Page | `client/src/pages/Events.tsx` |
+| Newsletter Popup | `client/src/components/NewsletterPopup.tsx` |
+| Layout | `client/src/components/Layout.tsx` |
+| Home Page | `client/src/pages/Home.tsx` |
+| Global CSS | `client/src/index.css` |
 
 ---
 
@@ -275,8 +231,7 @@ The newsletter popup is **fully functional** and ready to use!
 
 1. **Paystack Setup Help:** https://paystack.com/docs/
 2. **Domain Migration:** See `DOMAIN_MIGRATION_GUIDE.md`
-3. **Manus Support:** https://help.manus.im
-4. **Questions?** Chat with the team on WhatsApp: +254 794 277 833
+3. **Questions?** Chat with the team on WhatsApp: +254 794 277 833
 
 ---
 

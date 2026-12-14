@@ -1,9 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-/* Google Fonts: Playfair Display for headings, Source Sans 3 for body */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap');
-
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
