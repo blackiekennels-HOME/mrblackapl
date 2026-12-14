@@ -38,8 +38,12 @@ export default function Foster() {
   return (
     <div>
       <section className="relative py-28" style={{ background: "oklch(0.08 0 0)" }}>
-        <div className="absolute inset-0 bg-cover bg-center opacity-20" style={{ backgroundImage: `url(https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=1200&q=80)` }} />
+        <div className="absolute inset-0 bg-cover bg-center opacity-20" style={{ backgroundImage: `url(/images/resources/apl-puppy-care.svg)` }} />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to right, oklch(0.08 0 0 / 0.95) 0%, oklch(0.08 0 0 / 0.5) 100%)" }} />
+        <div className="absolute bottom-4 right-4 z-10 flex items-center gap-2 rounded-full bg-black/60 px-3 py-1.5 text-[10px] uppercase tracking-wider text-white/75">
+          <img src="/logo.png" alt="" aria-hidden="true" className="h-6 w-6 rounded-full object-contain" />
+          <span>Mr. Black APL archive photo</span>
+        </div>
         <div className="relative z-10 container">
           <div className="max-w-2xl">
             <div className="section-label">Open Your Home</div>
