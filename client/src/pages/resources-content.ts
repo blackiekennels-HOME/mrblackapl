@@ -112,8 +112,8 @@ export const articles: ResourceArticle[] = [
     category: "Animal Welfare & Education",
     categorySlugs: ["animal-welfare", "impact-stories"],
     date: "2026-12-14",
-    image: "/images/resources/kenya-dog-editorial.jpg",
-    imageAlt: "A dog sits outdoors in a Nairobi setting; illustrative editorial photography, not a rescue case.",
+    image: "/images/resources/apl-abandoned-animal-guide.svg",
+    imageAlt: "Mr. Black APL archive photograph of a black puppy; illustrative, not a rescue case or adoption listing.",
     blocks: [
       { heading: "Pause and assess safety", paragraphs: ["Take a moment to look for immediate risks such as traffic, nearby hazards or signs the animal may be frightened or unwell. Keep yourself and others at a safe distance. Do not chase, corner or handle an animal you cannot approach safely."] },
       { heading: "Contact appropriate help", paragraphs: ["If the animal appears injured or seriously ill, contact a nearby veterinary professional or local animal welfare support for advice as soon as you can. Describe what you can see and where the animal is. This guide cannot assess an animal's condition or replace veterinary advice."] },
