@@ -1,6 +1,6 @@
 export type ResourceBlock = {
   heading: string;
-  paragraphs: string[];
+  paragraphs?: string[];
   bullets?: string[];
   note?: string;
 };
