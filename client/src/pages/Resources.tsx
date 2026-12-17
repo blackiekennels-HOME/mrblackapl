@@ -41,7 +41,7 @@ export function useResourceSEO(title: string, description: string, path: string,
       document.head.appendChild(canonical);
     }
     canonical.href = url;
-    const schema = document.getElementById("resource-structured-data") || document.createElement("script");
+    const schema = document.querySelector<HTMLScriptElement>("#resource-structured-data") || document.createElement("script");
     schema.id = "resource-structured-data";
     schema.type = "application/ld+json";
     schema.textContent = JSON.stringify(structuredData || { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url });
